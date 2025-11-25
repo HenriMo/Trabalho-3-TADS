@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento em Tempo Real</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dashboard de Monitoramento</h1>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h2>Usuários Conectados</h2>
+                <p id="total-users">0</p>
+            </div>
+            <div class="stat-card">
+                <h2>Sala com Mais Usuários</h2>
+                <p id="top-room-name">N/A</p>
+                <span class="small-text">(<span id="top-room-users">0</span> usuários)</span>
+            </div>
+        </div>
+        <div class="room-controls">
+            <h2>Entrar em uma Sala</h2>
+            <button onclick="joinRoom('Geral')">Geral</button>
+            <button onclick="joinRoom('Suporte')">Suporte</button>
+            <button onclick="joinRoom('Desenvolvimento')">Desenvolvimento</button>
+            <p>Você está na sala: <strong id="current-room">Geral</strong></p>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
